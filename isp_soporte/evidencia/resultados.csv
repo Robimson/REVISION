@@ -1,0 +1,6 @@
+consulta,tiempo_cluster_ms,tiempo_nodo_unico_ms,factor_desempeno
+Consulta 1,54.33,15.54,3.5x
+Consulta 2,16.71,10.11,1.65x
+Consulta 3,5.31,5.47,0.97x
+Consulta 4,14.26,12.87,1.11x
+Consulta 5,17.23,13.63,1.26x
